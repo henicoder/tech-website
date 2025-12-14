@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Washroom Hygiene Reporting System</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+    }
+
+    header {
+      background:  #248b7d;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    #map {
+      height: 60vh;
+      width: 100%;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    h3 {
+      margin-bottom: 10px;
+    }
+
+    .form-box {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      max-width: 500px;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    select, button {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+    }
+
+    button {
+      background: #248b7d;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    button:hover {
+      background: #248b7d;
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+      background: #eaeaea;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<div class="complain-container">
+    <center>
+    <a href="mainpage.html" class="complain-link">COMPLAIN HERE</a>
+    </center>
+</div>
+
+
+<body>
+
+<header>
+  <h2>🚻 Washroom Hygiene Reporting System</h2>
+  <p>Crowdsourced Public Cleanliness Monitoring</p>
+</header>
+
+<div id="map"></div>
+
+
+</div>
+
+
+<script>
+  let map;
+  let userLat, userLng;
+
+  function initMap() {
+    if (navigator.geolocation) {
+      navigator.geolocation.getCurrentPosition(position => {
+        userLat = position.coords.latitude;
+        userLng = position.coords.longitude;
+
+        map = new google.maps.Map(document.getElementById("map"), {
+          center: { lat: userLat, lng: userLng },
+          zoom: 15
+        });
+
+        new google.maps.Marker({
+          position: { lat: userLat, lng: userLng },
+          map: map,
+          title: "Your Location",
+          icon: "http://maps.google.com/mapfiles/ms/icons/blue-dot.png"
+        });
+      });
+    }
+  }
+
+
+</script>
+
+<script
+  src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAP_API_KEY&callback=initMap"
+  async defer>
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cleaning Action</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+
+  .cleaning-section {
+    padding: 70px 20px;
+    text-align: center;
+
+    /* YOUR PROVIDED SHUTTERSTOCK IMAGE */
+    background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url("https://www.shutterstock.com/image-photo/interior-design-white-clean-public-600nw-2542837993.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  .cleaning-section h2 {
+    font-size: 32px;
+    color: #2dd4bf;
+    margin-bottom: 10px;
+  }
+
+  .cleaning-section p {
+    color: #f1f5f9;
+    font-size: 20px;
+    margin-bottom: 40px;
+  }
+
+  .cleaning-box {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+  }
+
+  .clean-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+  }
+
+  .clean-card h3 {
+    color: #248b7d;
+    margin-bottom: 15px;
+  }
+
+  .clean-card ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+  }
+
+  .clean-card ul li {
+    font-size: 15px;
+    margin-bottom: 10px;
+    color: #555;
+  }
+
+  .status {
+    margin-top: 35px;
+    background: #ffffff;
+    padding: 20px 30px;
+    border-radius: 12px;
+    display: inline-block;
+    box-shadow: 0 4px 10px rgba(112, 195, 189, 0.1);
+  }
+
+  .status span {
+    font-weight: bold;
+    color: #248b7d;
+  }
+
+  
+</style>
+</head>
+
+<body>
+
+<section class="cleaning-section">
+  <h2>🧹 Cleaning Action</h2>
+  <p>What happens after a complaint is reported</p>
+
+  <div class="cleaning-box">
+
+    <div class="clean-card">
+      <h3>🚨 Complaint Received</h3>
+      <ul>
+        <li>✔ User submits complaint</li>
+        <li>✔ Location detected</li>
+        <li>✔ Issue categorized</li>
+      </ul>
+    </div>
+
+    <div class="clean-card">
+      <h3>👷 Staff Assigned</h3>
+      <ul>
+        <li>✔ Nearest cleaner notified</li>
+        <li>✔ Task priority set</li>
+        <li>✔ Time assigned</li>
+      </ul>
+    </div>
+
+    <div class="clean-card">
+      <h3>🧼 Cleaning Checklist</h3>
+      <ul>
+        <li>✔ Floor & seat cleaned</li>
+        <li>✔ Water supply checked</li>
+        <li>✔ Dustbin emptied</li>
+        <li>✔ Locks & lights checked</li>
+      </ul>
+    </div>
+
+    <div class="clean-card">
+      <h3>📸 Status Updated</h3>
+      <ul>
+        <li>✔ Cleaning marked complete</li>
+        <li>✔ Photo uploaded</li>
+        <li>✔ Time logged</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="status">
+    🟢 <span>Last Cleaned:</span> 1 hour ago <br>
+    💧 <span>Water Available:</span> Yes <br>
+    ⭐ <span>Hygiene Rating:</span> 4.5 / 5
+  </div>
+
+  <div class="complain-container">
+    <center>
+    <a href="success.html" class="complain-link">     
+        <button onclick="addReport()">NEXT</button>
+    </a>
+    </center>
+</div>
+</section>
+
+</body>
+</html>
